@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>31アイスクリーム|WEBサイト</title>
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ローディング画面 -->
+<div class="loading" id="loading">
+<img alt="Loading..." class="loading-image" src="images/loading.png"/>
+</div>
+<!-- PC用背景 -->
+<div class="pc-background">
+<div class="floating-girl"></div>
+<div class="floating-girl-2"></div>
+<div class="floating-girl-3"></div>
+<div class="floating-girl-4"></div>
+<div class="floating-logo">31</div>
+</div>
+<!-- ヘッダー - PCでは画面幅いっぱい -->
+<header class="header">
+<div class="header-inner">
+<div class="logo"><img alt="31アイス ロゴ" src="images/logo.png"/></div>
+<nav class="header-nav">
+<a class="nav-item" href="#">
+                    スタッフ募集<br/>社員アルバイト
+                </a>
+<a class="nav-item" href="#">会社情報</a>
+<a class="nav-item" href="#">店舗情報</a>
+</nav>
+<a class="club-link" href="https://apps.apple.com/jp/app/31club-%E3%82%B5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AF%E3%83%B3%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id910133705" target="_blank">
+                モバイルオーダー <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+</header>
+
+    <!-- PC右側固定メニュー（PC時のみ表示） -->
+    <nav class="pc-side-menu" aria-label="ページ内メニュー">
+        <a class="pc-side-link" href="#flavor">フレーバー</a>
+        <a class="pc-side-link" href="#news">ニュース</a>
+        <a class="pc-side-link" href="#menu">メニュー</a>
+        <a class="pc-side-link" href="#" id="originalSiteLinkPc">元サイト</a>
+    </nav>
+<!-- メインコンテナ -->
+<div class="main-container">
+<!-- ハンバーガーメニューコンテナ -->
+<div class="container">
+<div class="hamburger-menu">
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+</div>
+<nav class="nav-menu">
+<a href="#flavor">フレーバー</a>
+<a href="#news">ニュース</a>
+<a href="#menu">メニュー</a>
+<a href="#" id="originalSiteLink">元サイト</a>
+</nav>
+</div>
+<!-- コンテンツ -->
+<main class="content">
+<!-- ファーストビュー -->
+<section class="hero">
+<div class="section-rectangle-image">
+<div class="decorative-rectangle">
+<div class="rectangle-text">31 ICE CREAM</div>
+</div>
+</div>
+<div class="hero-container">
+<div class="section-decoration hero-decoration"></div>
+<div class="hero-motto">
+<div class="line1">We make</div>
+<div class="line2">People</div>
+</div>
+<div class="girl-image-container">
+<div class="girl-image"></div>
+<div class="hero-happy"></div>
+</div>
+<div class="catch-copy-container">
+<p class="catch-copy">
+                            私達のモットーは<br/>アイスクリームを通じてお客様に<br/>"幸せ"をお届けすることです。
+                        </p>
+</div>
+</div>
+</section>
+<!-- FLAVORセクション -->
+<section class="flavor-section" id="flavor">
+<div class="section-decoration top"></div>
+<div class="flavor-inner">
+<h2 class="section-title">FLAVOR</h2>
+<p class="section-subtitle">フレーバー</p>
+</div>
+<div class="flavor-slider">
+<div class="flavor-slide-container">
+<div class="flavor-slide">
+<img alt="商品1" src="images/products_slide1.png"/>
+</div>
+<div class="flavor-slide">
+<img alt="商品2" src="images/products_slide2.png"/>
+</div>
+<div class="flavor-slide">
+<img alt="商品3" src="images/products_slide3.png"/>
+</div>
+<div class="flavor-slide">
+<img alt="商品4" src="images/products_slide4.png"/>
+</div>
+<div class="flavor-slide">
+<img alt="商品5" src="images/products_slide5.png"/>
+</div>
+<div class="flavor-slide">
+<img alt="商品6" src="images/products_slide6.png"/>
+</div>
+</div>
+</div>
+<div class="flavor-inner">
+<button class="flavor-button" id="flavorButton">
+                    ＋フレーバーを見る
+                </button>
+<div class="flavor-grid" id="flavorGrid">
+<!-- 期間限定フレーバー -->
+<div class="flavor-category">
+<h3 class="flavor-category-title">期間限定フレーバー</h3>
+<p class="flavor-category-subtitle">Limited</p>
+</div>
+<div class="flavor-item" data-flavor="flavor-01"><img alt="フレーバー1" src="images/1.png"/></div>
+<div class="flavor-item" data-flavor="flavor-02"><img alt="フレーバー2" src="images/2.png"/></div>
+<div class="flavor-item" data-flavor="flavor-03"><img alt="フレーバー3" src="images/3.png"/></div>
+<div class="flavor-item" data-flavor="flavor-04"><img alt="フレーバー4" src="images/4.png"/></div>
+<div class="flavor-item" data-flavor="flavor-05"><img alt="フレーバー5" src="images/5.png"/></div>
+<div class="flavor-item" data-flavor="flavor-06"><img alt="フレーバー6" src="images/6.png"/></div>
+<div class="flavor-item" data-flavor="flavor-07"><img alt="フレーバー7" src="images/7.png"/></div>
+<div class="flavor-item" data-flavor="flavor-08"><img alt="フレーバー8" src="images/8.png"/></div>
+<div class="flavor-item" data-flavor="flavor-09"><img alt="フレーバー9" src="images/9.png"/></div>
+<div class="flavor-item" data-flavor="flavor-10"><img alt="フレーバー10" src="images/10.png"/></div>
+<div class="flavor-item" data-flavor="flavor-11"><img alt="フレーバー11" src="images/11.png"/></div>
+<div class="flavor-item" data-flavor="flavor-12"><img alt="フレーバー12" src="images/12.png"/></div>
+<!-- 定番フレーバー -->
+<div class="flavor-category">
+<h3 class="flavor-category-title">定番フレーバー</h3>
+<p class="flavor-category-subtitle">standard</p>
+</div>
+<div class="flavor-item" data-flavor="flavor-13"><img alt="フレーバー13" src="images/13.png"/></div>
+<div class="flavor-item" data-flavor="flavor-14"><img alt="フレーバー14" src="images/14.png"/></div>
+<div class="flavor-item" data-flavor="flavor-15"><img alt="フレーバー15" src="images/15.png"/></div>
+<div class="flavor-item" data-flavor="flavor-16"><img alt="フレーバー16" src="images/16.png"/></div>
+<div class="flavor-item" data-flavor="flavor-17"><img alt="フレーバー17" src="images/17.png"/></div>
+<div class="flavor-item" data-flavor="flavor-18"><img alt="フレーバー18" src="images/18.png"/></div>
+<div class="flavor-item" data-flavor="flavor-19"><img alt="フレーバー19" src="images/19.png"/></div>
+<div class="flavor-item" data-flavor="flavor-20"><img alt="フレーバー20" src="images/20.png"/></div>
+<div class="flavor-item" data-flavor="flavor-21"><img alt="フレーバー21" src="images/21.png"/></div>
+<div class="flavor-item" data-flavor="flavor-22"><img alt="フレーバー22" src="images/22.png"/></div>
+<div class="flavor-item" data-flavor="flavor-23"><img alt="フレーバー23" src="images/23.png"/></div>
+<div class="flavor-item" data-flavor="flavor-24"><img alt="フレーバー24" src="images/24.png"/></div>
+<div class="flavor-item" data-flavor="flavor-25"><img alt="フレーバー25" src="images/25.png"/></div>
+<div class="flavor-item" data-flavor="flavor-26"><img alt="フレーバー26" src="images/26.png"/></div>
+<div class="flavor-item" data-flavor="flavor-27"><img alt="フレーバー27" src="images/27.png"/></div>
+<div class="flavor-item" data-flavor="flavor-28"><img alt="フレーバー28" src="images/28.png"/></div>
+<div class="flavor-item" data-flavor="flavor-29"><img alt="フレーバー29" src="images/29.png"/></div>
+<div class="flavor-item" data-flavor="flavor-30"><img alt="フレーバー30" src="images/30.png"/></div>
+<div class="flavor-item" data-flavor="flavor-31"><img alt="フレーバー31" src="images/31.png"/></div></div>
+</div>
+</section>
+<!-- NEWSセクション -->
+<section class="news-section" id="news">
+<div class="section-decoration top"></div>
+<div class="news-inner">
+<h2 class="section-title">NEWS</h2>
+<p class="section-subtitle">ニュース</p>
+<div class="news-main">
+<div class="news-image"></div>
+<button class="detail-button" onclick="window.open('https://www.31ice.co.jp/contents/product/cake/ic183.html', '_blank')">
+                    詳細を見る
+                </button>
+</div>
+<div class="news-list">
+<div class="news-item">
+<div class="news-date">2025年1月15日</div>
+<button class="news-button" onclick="window.open('https://www.31ice.co.jp/contents/topics/260109_01.html', '_blank')" style="background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 0; width: 100%;">
+                            新作フレーバー「ドバイスタイルチョコレート」が登場！
+                        </button>
+</div>
+<div class="news-item">
+<div class="news-date">2025年1月10日</div>
+<button class="news-button" onclick="window.open('https://www.31ice.co.jp/generalelection25/site/', '_blank')" style="background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 0; width: 100%;">
+                            復刻&amp;人気NO.1をかけた「サーティワン#推しフレーバー総選挙2025」
+                        </button>
+</div>
+<div class="news-item">
+<div class="news-date">2025年1月5日</div>
+<button class="news-button" onclick="window.open('https://www.31ice.co.jp/contents/product/cake/ic182.html', '_blank')" style="background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 0; width: 100%;">
+                            期間限定！12月の新作フレーバー「ゴディバ監修マリアージュデュショコラ」
+                        </button>
+</div>
+</div>
+</div></section>
+<!-- MENUセクション -->
+<section class="menu-section" id="menu">
+<div class="menu-background-decoration"></div>
+<div class="section-decoration top"></div>
+<div class="menu-inner">
+<h2 class="section-title">MENU</h2>
+<p class="section-subtitle">メニュー</p>
+<div class="menu-slider-container">
+<button class="menu-nav-button menu-prev" id="menuPrev">‹</button>
+<button class="menu-nav-button menu-next" id="menuNext">›</button>
+<div class="menu-slider-viewport">
+<div class="menu-slider" id="menuSlider">
+<div class="menu-slide">
+<div class="menu-product-image"><img alt="アイスクリーム" src="images/ice-cream-icon.png" style="width: 200px; height: 200px; object-fit: contain;"/></div>
+<button class="menu-button" onclick="window.open('https://www.31ice.co.jp/contents/topics/230509_01.html', '_blank')">
+<div class="menu-button-text">
+                                    フレッシュパック
+                                    <div class="menu-button-subtitle">お気に入りのフレーバーをたっぷり</div>
+</div>
+</button>
+</div>
+<div class="menu-slide">
+<div class="menu-product-image"><img alt="ドリンク" src="images/drink-icon.png" style="width: 200px; height: 200px; object-fit: contain;"/></div>
+<button class="menu-button" onclick="window.open('https://www.31ice.co.jp/contents/product/drink/', '_blank')">
+<div class="menu-button-text">
+                                    アイスクリームドリンク
+                                    <div class="menu-button-subtitle">クリーミーさが特徴的</div>
+</div>
+</button>
+</div>
+<div class="menu-slide">
+<div class="menu-product-image"><img alt="ケーキ" src="images/cake-icon.png" style="width: 200px; height: 200px; object-fit: contain;"/></div>
+<button class="menu-button" onclick="window.open('https://www.31ice.co.jp/contents/topics/210401_03.html', '_blank')">
+<div class="menu-button-text">
+                                    バラエティボックス
+                                    <div class="menu-button-subtitle">シーンに合わせて個数が選べる！</div>
+</div>
+</button>
+</div>
+</div>
+</div>
+<div class="menu-indicators">
+<div class="menu-indicator active" data-slide="0"></div>
+<div class="menu-indicator" data-slide="1"></div>
+<div class="menu-indicator" data-slide="2"></div>
+</div>
+</div>
+</div></section>
+</main>
+<!-- MENUとフッターの間のセクション装飾（フッター直上） -->
+<div class="section-decoration static"></div>
+</div>
+<!-- フッター - PCでは画面幅いっぱい -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-grid">
+<!-- 左：フレーバー -->
+<div class="footer-column">
+<h3 class="footer-title">フレーバー</h3>
+<ul class="footer-links">
+<li><a href="#">バラエティボックス</a></li>
+<li><a href="#">アイスクリームケーキ</a></li>
+<li><a href="#">サンデー</a></li>
+<li><a href="#">フレッシュパック</a></li>
+<li><a href="#">アイスクリームドリンク</a></li>
+<li><a href="#">クレープ</a></li>
+<li><a href="#">サーティワンカップ</a></li>
+<li><a href="#">アレルギー・エネルギー・栄養成分</a></li>
+</ul>
+</div>
+<!-- 中：会社情報 -->
+<div class="footer-column">
+<h3 class="footer-title">会社情報</h3>
+<ul class="footer-links">
+<li><a href="#">サーティワン早わかり</a></li>
+<li><a href="#">プレスリリース</a></li>
+<li><a href="#">企業情報</a></li>
+<li><a href="#">IR 情報</a></li>
+<li><a href="#">サステナビリティ</a></li>
+<li><a href="#">採用情報</a></li>
+<li><a href="#">店舗物件募集</a></li>
+</ul>
+</div>
+<!-- 右：店舗情報・公式SNS -->
+<div class="footer-column">
+<h3 class="footer-title">店舗情報</h3>
+<a class="footer-store-link" href="#">新規・リニューアル店舗のご案内</a>
+<div class="footer-sns">
+<h3 class="footer-sns-title">公式 SNS</h3>
+<div class="footer-sns-icons">
+<a aria-label="Instagram" class="footer-sns-icon instagram" href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a aria-label="LINE" class="footer-sns-icon line-app" href="#">
+<i class="fa-brands fa-line"></i>
+</a>
+
+<a aria-label="YouTube" class="footer-sns-icon youtube" href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2025 31アイスクリーム. All rights reserved.</p>
+<p>We make people happy.®</p>
+</div></footer>
+<!-- モーダル -->
+<div class="modal" id="flavorModal">
+<div class="modal-content">
+<span class="close">×</span>
+<div class="modal-image" id="modalImage"></div>
+<p id="modalText"></p>
+</div>
+</div>
+<script defer="" src="js/script.js"></script>
+</body>
+</html>
